@@ -69,6 +69,10 @@ dt{font:600 20px Sora,sans-serif}dd{margin:6px 0 0;color:var(--quiet)}
 /* Text pages, such as the privacy policy */
 .text{max-width:720px}.text h2{font-size:22px;margin:32px 0 6px}.text p+p{margin-top:12px}
 
+/* Updates page */
+.update+.update{margin-top:44px;padding-top:44px;border-top:1px solid var(--line)}
+.update h2{font-size:26px;margin:4px 0 12px}.date{color:var(--quiet);font-size:15px}
+
 footer{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;justify-content:space-between}
 footer a{display:inline-flex;min-height:44px;align-items:center}
 footer.band{padding-block:26px}
