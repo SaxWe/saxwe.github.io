@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How to make a video fit Discord’s size limit</title>
+<meta name="description" content="Discord’s size limits, what quality to expect for each video length, and how to make a video fit on a Windows PC.">
+<meta name="viewport" content="width=device-width">
+<meta property="og:title" content="How to make a video fit Discord’s size limit">
+<meta property="og:description" content="Discord’s size limits, what quality to expect for each video length, and how to make a video fit on a Windows PC.">
+<link rel="icon" href="img/worksthere-icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="blue">
+<nav>
+  <a class="home" href="index.html">SaxWe</a>
+  <a href="index.html#apps">Apps</a>
+  <a href="guides.html">Guides</a>
+  <a href="updates.html">Updates</a>
+  <a href="mailto:saxwesupport@proton.me">Contact</a>
+</nav>
+<header class="band" style="padding-top:20px;padding-bottom:44px"><div class="in text"><h1>Make a video fit Discord</h1><p class="lead">Without Nitro, Discord takes files up to 20 MB. A minute of phone video is often much larger, so it has to be made smaller first.</p></div></header>
+</div>
+<main class="band"><div class="in text guide">
+<h2>With WorksThere</h2>
+<!-- At release, replace this line with the download button: <a class="btn" href="...">Get WorksThere</a> -->
+<p class="soon">WorksThere is free and coming soon to the Microsoft Store, for Windows 10 and 11. Until then, the other ways below work today.</p>
+<ol>
+  <li>Drop the video into the window.</li>
+  <li>Pick <b>Ready for Social Media</b> and choose <b>Discord</b>.</li>
+  <li>If you have Nitro, press the cog and pick your plan.</li>
+  <li>Press <b>Convert</b>, then send the new file in Discord.</li>
+</ol>
+<p>You don’t have to work out any settings. The app aims just under your plan’s limit and only makes the picture smaller when it has to. <b>Trim</b> keeps just the part you want, which helps the quality most.</p>
+<figure>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/worksthere-guide-discord-video-dark.webp">
+    <img src="img/worksthere-guide-discord-video-light.webp" width="1600" height="1320" alt="A 55.2 MB iPhone video in WorksThere with Discord picked, going to about 19 MB">
+  </picture>
+  <figcaption>An 18-second video of 55.2 MB. The finished file was 18.3 MB, still at 1080p.</figcaption>
+</figure>
+<h2>Discord’s limits</h2>
+<table>
+  <thead><tr><th>Plan</th><th>Largest file</th></tr></thead>
+  <tbody>
+    <tr><td>Free</td><td>20 MB</td></tr>
+    <tr><td>Nitro Basic</td><td>50 MB</td></tr>
+    <tr><td>Nitro</td><td>1 GB</td></tr>
+  </tbody>
+</table>
+<p>These are from <a href="https://support.discord.com/hc/en-us/articles/25444343291031-File-Attachments-FAQ">Discord’s own help page</a>, checked in December 2026. Discord says it’s trying out other limits, so yours may be different.</p>
+<h2>What quality can you expect?</h2>
+<p>The limit is the same for every length, so a longer video gets less data for each second. This is about how large a picture WorksThere keeps when it has to fit a normal 1080p video under the free limit:</p>
+<table>
+  <thead><tr><th>Length</th><th>Data for each second</th><th>Picture height</th></tr></thead>
+  <tbody>
+    <tr><td>30 seconds</td><td>4.9 Mbps</td><td>1080 pixels (full size)</td></tr>
+    <tr><td>1 minute</td><td>2.5 Mbps</td><td>about 930 pixels</td></tr>
+    <tr><td>2 minutes</td><td>1.2 Mbps</td><td>about 640 pixels</td></tr>
+    <tr><td>5 minutes</td><td>0.5 Mbps</td><td>about 380 pixels</td></tr>
+    <tr><td>10 minutes</td><td>0.25 Mbps</td><td>about 270 pixels</td></tr>
+  </tbody>
+</table>
+<p>Past two or three minutes, trimming the video or sharing a link to it usually looks better.</p>
+<h2>With Clipchamp</h2>
+<p>Clipchamp is Microsoft’s video editor, and it’s free for this. Trim the video, then export it at 720p or 480p. You can’t type a size, so check the file and try a lower resolution if it’s still over the limit.</p>
+<h2>With HandBrake</h2>
+<p>HandBrake is a free, open source converter with many more settings. On its Video tab, choose an average bitrate instead of constant quality. For a free account, divide 140,000 by the length in seconds and take off 130 for the sound. A 60-second video gets about 2,200 kbps.</p>
+<h2>More guides</h2>
+<ul>
+  <li><a href="heic-to-jpg-without-uploading.html">Convert HEIC to JPG without uploading your photos</a></li>
+  <li><a href="remove-location-from-photos.html">Remove the location from your photos</a></li>
+  <li><a href="video-too-big-to-email.html">Email a video that’s too big</a></li>
+  <li><a href="combine-photos-into-one-pdf.html">Combine photos into one PDF without uploading them</a></li>
+</ul>
+<p><a href="worksthere.html">See everything WorksThere does</a></p>
+</div></main>
+
+<footer class="band deep">
+  <span>Made by SaxWe</span>
+  <a href="https://ko-fi.com/saxwe">Support SaxWe on Ko-fi</a>
+  <a href="mailto:saxwesupport@proton.me">saxwesupport@proton.me</a>
+</footer>
+</body>
+</html>
