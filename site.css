@@ -69,6 +69,16 @@ dt{font:600 20px Sora,sans-serif}dd{margin:6px 0 0;color:var(--quiet)}
 /* Text pages, such as the privacy policy */
 .text{max-width:720px}.text h2{font-size:22px;margin:32px 0 6px}.text p+p{margin-top:12px}
 
+/* Guides */
+.guide ol,.guide ul{margin:12px 0 0;padding-left:24px}.guide li+li{margin-top:8px}.guide .soon{margin-bottom:16px}
+.guide ol+p,.guide table+p,.guide p+table{margin-top:14px}.guide ul+p{margin-top:20px}
+.guide figure{margin:28px 0 0}.guide figcaption{margin-top:10px;color:var(--quiet);font-size:15px}
+.guide table{width:100%;border-collapse:collapse;margin-top:12px}
+.guide th,.guide td{text-align:left;vertical-align:top;padding:10px 16px 10px 0;border-bottom:1px solid var(--line)}
+.guides{list-style:none;margin:0;padding:0}.guides li+li{margin-top:30px;padding-top:30px;border-top:1px solid var(--line)}
+.text .guides h2{font-size:24px;margin:0 0 8px}
+.links{margin:0;padding:0;list-style:none;display:grid;gap:12px;font-size:19px}
+
 /* Updates page */
 .update+.update{margin-top:44px;padding-top:44px;border-top:1px solid var(--line)}
 .update h2{font-size:26px;margin:4px 0 12px}.date{color:var(--quiet);font-size:15px}
@@ -85,4 +95,4 @@ footer.band{padding-block:26px}
   .scene{top:auto;height:auto;width:1000px;left:calc(50% - 722px)}
   .hero.hero{background:linear-gradient(var(--sky1) 45%,var(--sky2))}
 }
-@media(max-width:460px){dl{grid-template-columns:minmax(0,1fr)}.themes{gap:16px 12px}nav{gap:0 20px}}
+@media(max-width:460px){dl{grid-template-columns:minmax(0,1fr)}.themes{gap:16px 12px}nav{gap:0 14px;font-size:16px}}
