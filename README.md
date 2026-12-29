@@ -18,6 +18,6 @@ Plain web pages, with nothing to build. GitHub Pages can serve this folder as it
 - In `worksthere.html`, replace "Coming soon" with the download button (there's a comment where it goes), and link the code.
 - In `index.html`, replace "Coming soon".
 
-## When the Ko-fi page is ready
+## Donations
 
-- Add a "Support SaxWe on Ko-fi" link to the footer of every page, and a button in the "Free and open source" part of `worksthere.html`. Use a plain link, not Ko-fi's widget, so the site stays free of tracking.
+Ko-fi is a plain link in the footer of every page, and a button in `worksthere.html`. Don't use Ko-fi's widget: the privacy page says the site has no tracking.

@@ -23,7 +23,7 @@ a{color:var(--link);text-underline-offset:3px}
 .band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
 .in{max-width:1180px;margin:auto}
 .blue{background:var(--blue);color:#fff}.deep{background:var(--deep);color:#fff}.tint{background:var(--tint)}
-.blue a,.deep a{color:#fff}
+.blue a:not(.btn),.deep a:not(.btn){color:#fff}
 
 nav{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding:14px max(5vw,16px);position:relative;z-index:1}
 nav a{color:#fff;text-decoration:none;min-height:44px;display:flex;align-items:center}
