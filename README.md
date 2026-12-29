@@ -4,6 +4,7 @@ Plain web pages, with nothing to build. GitHub Pages can serve this folder as it
 
 - `index.html` is the home page. It has one `<article class="app">` per app.
 - `worksthere.html` is the WorksThere page, and `worksthere-privacy.html` its privacy policy.
+- `updates.html` has the news for every app, newest first.
 - `site.css` has the look of every page. The colors are at the top.
 - Pictures are in `img`, named after their app. Fonts are in `fonts`, with their licenses.
 
@@ -12,6 +13,13 @@ Plain web pages, with nothing to build. GitHub Pages can serve this folder as it
 1. Copy one `<article class="app">` in `index.html` and change its text, pictures and links.
 2. Copy `worksthere.html` to `appname.html` and do the same.
 3. Copy `worksthere-privacy.html` if the app needs a policy of its own.
+
+## Posting an update
+
+Post one update for each version people can download, not for each code change. Say only what is in that version.
+
+1. In `updates.html`, copy one `<article class="update">` to the top of the list and change its `id`, date and text.
+2. Post the same text on Ko-fi by hand. Ko-fi has no way for programs to post, and its terms don't allow bots or other automatic means.
 
 ## When WorksThere is released
 
