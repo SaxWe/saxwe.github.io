@@ -31,9 +31,8 @@ Post one update for each version people can download, not for each code change. 
 
 ## When WorksThere is released
 
-- In `worksthere.html`, replace "Coming soon" with the download button (there's a comment where it goes), and link the code.
-- In `index.html`, replace "Coming soon".
-- In each guide, replace the "coming soon" line with the download button.
+- Publish the Store and GitHub buttons only once the app is public in the Store and its code is public on GitHub.
+- Post the release in `updates.html`.
 
 ## Donations
 
